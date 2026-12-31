@@ -134,10 +134,10 @@ For implementation guides and a live portable list example, see [Client integrat
 - Pure hypersnap? no, by design (it's a client for both networks. Hypersnap reads and writes go straight from the browser to a public Hypersnap node, haatz.quilibrium.com, falling back to hypersnap.rainonmeproductions.com if it's down; either can be picked in About. Hypersnap sign-in uses your recovery phrase once, in the browser, to add a 90-day browser-held key; works for native accounts too. No Neynar. Outside Hypersnap: Farcaster feeds read Farcaster's public Snapchain node, snap.farcaster.xyz, which also tells which app wrote a cast for the per-network filters; Farcaster sign-in uses farcaster.xyz's signer API, and Farcaster posts go through a relay on TabbyCats' own Cloudflare Worker; the channel directory comes from Farcaster's public channel API; shared-feed short links are stored on that Worker.)
 
 ### Terminus
-- Description: A lightweight, native iOS client for Hypersnap. Feeds, threads, channels, notifications and posting, with your keys kept on your iPhone.
+- Description: a native client for iPhone, iPad and Android, and a web app. Feeds, threads, channels, notifications, lists, articles, scheduled posts and free Hypersnap sign-up.
 - Developer: [kyb](https://warpcats.com/kyb)
-- Link(s): [TestFlight](https://testflight.apple.com/join/cSPBnkud)
-- Pure hypersnap? ✅ (Every read and post goes to Hypersnap nodes, and sign-in adds a Hypersnap-only signer. Two read-only lookups go to Farcaster's public API through Terminus's proxy: the channel directory (names and images) and accounts' opt-in status.)
+- Link(s): [website](https://onterminus.com) | [web app](https://app.onterminus.com) | [TestFlight](https://testflight.apple.com/join/cSPBnkud) | [Google Play](https://play.google.com/store/apps/details?id=com.hypersnap.client) | [Android APK](https://onterminus.com/android) | [docs](https://docs.onterminus.com) | [social](https://warpcats.com/terminusapp)
+- Pure hypersnap? ✅ (Every read and post goes to Hypersnap nodes, and sign-in adds a Hypersnap-only signer. A few read-only lookups go to Farcaster's public API: the channel directory (names and images), accounts' opt-in and ban status, and older posts behind short farcaster.xyz links. Ban Record asks Farcaster about your own account, only when you ask it to.)
 
 ### Vibeshift
 - Description: An installable Farcaster web client with customizable feeds for friends, channels, starter packs, and signer apps. Includes signer-app labels and filters, Network School vote/burn badges, Farcaster Stats integration, bulk follow/unfollow tools, threaded conversations, miniapps, tipping, notifications, and themes. Bring your own QStorage or Pinata credentials for image uploads.
