@@ -134,6 +134,13 @@ For implementation guides and a live portable list example, see [Client integrat
 - Pure hypersnap? no, by design (it's a client for both networks. Hypersnap reads and writes go straight from the browser to a public Hypersnap node, haatz.quilibrium.com, falling back to hypersnap.rainonmeproductions.com if it's down; either can be picked in About. Hypersnap sign-in uses your recovery phrase once, in the browser, to add a 90-day browser-held key; works for native accounts too. No Neynar. Outside Hypersnap: Farcaster feeds read Farcaster's public Snapchain node, snap.farcaster.xyz, which also tells which app wrote a cast for the per-network filters; Farcaster sign-in uses farcaster.xyz's signer API, and Farcaster posts go through a relay on TabbyCats' own Cloudflare Worker; the channel directory comes from Farcaster's public channel API; shared-feed short links are stored on that Worker.)
 
 ### Terminus
+
+<a href="images/terminus.jpg" target="_blank">
+  <img src="images/terminus_400w.jpg"
+       alt="Terminus"
+       width="400">
+</a>
+
 - Description: a native client for iPhone, iPad and Android, and a web app. Feeds, threads, channels, notifications, lists, articles, scheduled posts and free Hypersnap sign-up.
 - Developer: [kyb](https://warpcats.com/kyb)
 - Link(s): [website](https://onterminus.com) | [web app](https://app.onterminus.com) | [TestFlight](https://testflight.apple.com/join/cSPBnkud) | [Google Play](https://play.google.com/store/apps/details?id=com.hypersnap.client) | [Android APK](https://onterminus.com/android) | [docs](https://docs.onterminus.com) | [social](https://warpcats.com/terminusapp)
